@@ -1,0 +1,14 @@
+[tool.poetry]
+name = "your-bot"
+version = "0.1.0"
+description = "Telegram Bot"
+authors = ["Your Name <your@email.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.8"
+python-telegram-bot = "^20.7"
+# добавьте другие зависимости
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
